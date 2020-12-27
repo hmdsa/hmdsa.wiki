@@ -1,1 +1,1 @@
-Welcome to the hmdsa wiki!
+Welcome to the HMDSA wiki!
